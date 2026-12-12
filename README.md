@@ -97,17 +97,17 @@ Coming soon:
 ---
 
 
+
 ## 📊 GitHub Statistics
 
 <div align="center">
 
 <img src="https://github-readme-stats.vercel.app/api?username=kristykher13&show_icons=true&theme=tokyonight&hide_border=true" height="140"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kristykher13&layout=compact&theme=tokyonight&hide_border=true" height="140"/>
-
 <img src="https://streak-stats.demolab.com?user=kristykher13&theme=tokyonight&hide_border=true" height="130"/>
 
 </div>
+
 
 ---
 
